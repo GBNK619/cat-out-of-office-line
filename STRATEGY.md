@@ -24,3 +24,5 @@ to reach the office, and a closing instruction for urgent matters. Keeping
 that corporate skeleton intact is what lets the feline details land — the
 reader recognises the format instantly, then enjoys how thoroughly the cat
 has rewritten its contents around its own comfort.
+
+Validation: entry text is 177 characters, inside the 1 to 200 gate, and two runs from a foreign cwd produced byte-identical entry.txt.
